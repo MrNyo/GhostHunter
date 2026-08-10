@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7471432515822083024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
+  m_Name: BB_Enemy
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
+  VersionTimestamp: 639197593870894966
+  AssetID:
+    m_Value0: 6056324633695732949
+    m_Value1: 7041646828860883242
+  m_Blackboard:
+    m_Variables:
+    - rid: 5605572165854560891
+    - rid: 5605572165854560893
+    - rid: 5605572165854560897
+    - rid: 5605572165854560899
+    - rid: 5605572165854560901
+  m_SharedBlackboardVariableGuids:
+  - m_Value0: 5978507467061306184
+    m_Value1: 15028572507390158350
+  - m_Value0: 13473341878785127989
+    m_Value1: 15238810339908868943
+  - m_Value0: 8514661144781746798
+    m_Value1: 557770625141680977
+  - m_Value0: 7935804278789783926
+    m_Value1: 13325891814687572215
+  - m_Value0: 2390609577281752738
+    m_Value1: 12760045680904962912
+  references:
+    version: 2
+    RefIds:
+    - rid: 5605572165854560891
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5978507467061306184
+          m_Value1: 15028572507390158350
+        Name: Self
+        m_Value: {fileID: 0}
+    - rid: 5605572165854560893
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13473341878785127989
+          m_Value1: 15238810339908868943
+        Name: Player
+        m_Value: {fileID: 0}
+    - rid: 5605572165854560897
+      type: {class: 'BlackboardVariable`1[[States, Assembly-CSharp]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 8514661144781746798
+          m_Value1: 557770625141680977
+        Name: State
+        m_Value: 0
+    - rid: 5605572165854560899
+      type: {class: 'BlackboardVariable`1[[System.Int32, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7935804278789783926
+          m_Value1: 13325891814687572215
+        Name: DetectRadius
+        m_Value: 10
+    - rid: 5605572165854560901
+      type: {class: 'BlackboardVariable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]], mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2390609577281752738
+          m_Value1: 12760045680904962912
+        Name: Waypoints
+        m_Value: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd922ae02c94c87a66e46a10a7319b9, type: 3}
+  m_Name: BB_Enemy
+  m_EditorClassIdentifier: Unity.Behavior.Authoring::Unity.Behavior.BehaviorBlackboardAuthoringAsset
+  AssetID:
+    m_Value0: 6056324633695732949
+    m_Value1: 7041646828860883242
+  m_Variables:
+  - rid: 5605572165854560890
+  - rid: 5605572165854560892
+  - rid: 5605572165854560896
+  - rid: 5605572165854560898
+  - rid: 5605572165854560900
+  m_VersionTimestamp: 639197593870894966
+  m_CommandBuffer:
+    m_Commands: []
+  m_RuntimeBlackboardAsset: {fileID: -7471432515822083024}
+  references:
+    version: 2
+    RefIds:
+    - rid: 5605572165854560890
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 5978507467061306184
+          m_Value1: 15028572507390158350
+        Name: Self
+        IsExposed: 1
+        m_IsShared: 1
+        m_Value: {fileID: 0}
+    - rid: 5605572165854560892
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 13473341878785127989
+          m_Value1: 15238810339908868943
+        Name: Player
+        IsExposed: 1
+        m_IsShared: 1
+        m_Value: {fileID: 0}
+    - rid: 5605572165854560896
+      type: {class: 'TypedVariableModel`1[[States, Assembly-CSharp]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 8514661144781746798
+          m_Value1: 557770625141680977
+        Name: State
+        IsExposed: 1
+        m_IsShared: 1
+        m_Value: 0
+    - rid: 5605572165854560898
+      type: {class: 'TypedVariableModel`1[[System.Int32, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 7935804278789783926
+          m_Value1: 13325891814687572215
+        Name: DetectRadius
+        IsExposed: 1
+        m_IsShared: 1
+        m_Value: 10
+    - rid: 5605572165854560900
+      type: {class: 'TypedVariableModel`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]], mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 2390609577281752738
+          m_Value1: 12760045680904962912
+        Name: Waypoints
+        IsExposed: 1
+        m_IsShared: 1
+        m_Value: []
