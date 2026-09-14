@@ -16,6 +16,7 @@ public class GameLogik : MonoBehaviour
     {
         _spawns = GameObject.FindGameObjectsWithTag("Spawn");
         _trapperspawns = GameObject.FindGameObjectsWithTag("CornerSpawn");
+        SpawnEnemies();
     }
 
     /// <summary>

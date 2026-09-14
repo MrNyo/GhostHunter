@@ -156399,6 +156399,54 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -6123750455647848452, guid: 73110995570de694fa3cea967a28fe1b, type: 3}
+--- !u!1 &1032272441
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1032272443}
+  - component: {fileID: 1032272442}
+  m_Layer: 0
+  m_Name: GameLogik
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1032272442
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1032272441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de1b27d6d4625b8468c663c30fd39fc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameLogik
+  enemies:
+  - {fileID: 6209731204268328461, guid: 6eeceabac0aa0b0499dc0e009f7a237e, type: 3}
+  - {fileID: 7358638578555871299, guid: 1ab11203cc1cd784eabd95bd09a54313, type: 3}
+  - {fileID: 2948356453492279035, guid: 5d1a47f3a5861a8498f7ca3d9e869e15, type: 3}
+--- !u!4 &1032272443
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1032272441}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -9.99982, y: -0, z: -15.3223}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1032282703 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 373952798321998341, guid: 84dbd2ea2007b704f9d17c94fd44087a, type: 3}
@@ -322002,3 +322050,4 @@ SceneRoots:
   - {fileID: 643041056}
   - {fileID: 421160705}
   - {fileID: 1279739554}
+  - {fileID: 1032272443}
