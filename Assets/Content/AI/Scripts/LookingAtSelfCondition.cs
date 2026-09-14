@@ -10,6 +10,14 @@ public partial class LookingAtSelfCondition : Condition
     [SerializeReference] public BlackboardVariable<GameObject> Player;
     [SerializeReference] public BlackboardVariable<GameObject> Self;
 
+    /// <summary>
+    /// Prüft, ob sich der Spieler innerhalb des horizontalen Sichtfelds
+    /// vor dem aktuellen Objekt befindet.
+    /// </summary>
+    /// <returns>
+    /// <c>true</c>, wenn der Spieler innerhalb eines Sichtfelds von 100 Grad liegt;
+    /// andernfalls <c>false</c>.
+    /// </returns>
     public override bool IsTrue()
     {
         Vector3 playerDirection = Player.Value.transform.position;
@@ -24,12 +32,4 @@ public partial class LookingAtSelfCondition : Condition
         return false;
     }
 
-    public override void OnStart()
-    {
-        
-    }
-
-    public override void OnEnd()
-    {
-    }
 }

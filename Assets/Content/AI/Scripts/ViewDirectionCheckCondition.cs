@@ -10,6 +10,14 @@ public partial class ViewDirectionCheckCondition : Condition
     [SerializeReference] public BlackboardVariable<float> Angle;
     [SerializeReference] public BlackboardVariable<GameObject> Searcher;
 
+    /// <summary>
+    /// Prüft, ob sich das versteckte Objekt innerhalb des Sichtfelds
+    /// des suchenden Objekts befindet.
+    /// </summary>
+    /// <returns>
+    /// <c>true</c>, wenn sich der Hider innerhalb des konfigurierten Sichtwinkels
+    /// des Searchers befindet; andernfalls <c>false</c>.
+    /// </returns>
     public override bool IsTrue()
     {
         Vector3 playerDirection = Searcher.Value.transform.position;
@@ -23,12 +31,5 @@ public partial class ViewDirectionCheckCondition : Condition
         }
         return false;
     }
-
-    public override void OnStart()
-    {
-    }
-
-    public override void OnEnd()
-    {
-    }
+    
 }

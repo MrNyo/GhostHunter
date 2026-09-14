@@ -14,6 +14,9 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private GameObject highscorePage;
     private TextMeshPro highscoreText;
 
+    /// <summary>
+    /// Speichert einen einzelnen Highscore-Eintrag mit Spielername und Punktzahl.
+    /// </summary>
     [System.Serializable]
     public class Highscore
     {
@@ -21,17 +24,31 @@ public class MainMenu : MonoBehaviour
         public string highscore;
     }
 
+    /// <summary>
+    /// Fasst mehrere Highscore-Einträge zusammen, damit sie mit JsonUtility
+    /// als ein Objekt serialisiert und deserialisiert werden können.
+    /// </summary>
     [System.Serializable]
     public class Highscores
     {
         public Highscore[] highscores;
     }
     
+    /// <summary>
+    /// Lädt die Unity-Szene mit dem angegebenen Build-Index.
+    /// </summary>
+    /// <param name="levelIndex">
+    /// Der Build-Index der zu ladenden Szene.
+    /// </param>
     public void LoadLevel(int lvl)
     {
         SceneManager.LoadScene(lvl);
     }
     
+    /// <summary>
+    /// Öffnet die Highscore-Seite und stellt die im JSON-TextAsset gespeicherten
+    /// Highscore-Einträge in der Benutzeroberfläche dar.
+    /// </summary>
     public void LoadHighscore()
     {
         mainPage.SetActive(false);
@@ -48,12 +65,18 @@ public class MainMenu : MonoBehaviour
         highscoreLabel.text = textBoxtext;
     }
 
+    /// <summary>
+    /// Kehrt von der Highscore-Seite zur Hauptmenü-Seite zurück.
+    /// </summary>
     public void Back()
     {
         mainPage.SetActive(true);
         highscorePage.SetActive(false);
     }
 
+    /// <summary>
+    /// Beendet das Spiel. Im Unity Editor wird stattdessen der Play-Modus beendet.
+    /// </summary>
     public void Exit()
     {
         #if UNITY_EDITOR

@@ -16,24 +16,36 @@ public partial class AttackMoveAction : Action
     private Health _targetHealth;
     float _cooldownTimer;
 
-    
+    /// <summary>
+    /// Initialisiert den Angriffs-Node beim Start.
+    /// Setzt den Angriffscooldown zurück und lädt die Health-Komponente des Zielspielers.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Running"/>, damit der Node im Behavior Graph weiter ausgeführt wird.
+    /// </returns>
     protected override Status OnStart()
     {
         _cooldownTimer = 0f;
         _targetHealth =  Player.Value.GetComponent<Health>();
         return Status.Running;
     }
-
+    /// <summary>
+    /// Prüft den Abstand zum Spieler und fügt diesem in festen Zeitabständen Schaden zu,
+    /// solange er sich innerhalb der Angriffsreichweite befindet.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Running"/>, solange sich das Ziel in Reichweite befindet;
+    /// andernfalls <see cref="Status.Failure"/>.
+    /// </returns>
     protected override Status OnUpdate()
     {
         float dist = Vector3.Distance(Self.Value.transform.position, Player.Value.transform.position);
         if (dist > Range.Value)
-            return Status.Failure; // faellt an Parent zurueck, z.B. zurueck zu Stalk
+            return Status.Failure; 
  
         _cooldownTimer -= Time.deltaTime;
         if (_cooldownTimer <= 0f)
         {
-            //_animator?.SetTrigger("Attack");
             _targetHealth.TakeDamage(Damage.Value);
             _cooldownTimer = Cooldown.Value;
         }
@@ -41,8 +53,5 @@ public partial class AttackMoveAction : Action
         return Status.Running;
     }
 
-    protected override void OnEnd()
-    {
-    }
 }
 

@@ -10,21 +10,18 @@ public partial class AttachToCelingAction : Action
 {
     [SerializeReference] public BlackboardVariable<GameObject> Self;
 
-    
+    /// <summary>
+    /// Startet den Node und setzt den Rigidbody des aktuellen Objekts auf kinematisch.
+    /// Dadurch wird das Objekt nicht mehr durch die Unity-Physik beeinflusst.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Running"/>, damit der Node im Behavior Graph weiter ausgeführt wird.
+    /// </returns>
     protected override Status OnStart()
     {
         Rigidbody rigi = Self.Value.GetComponent<Rigidbody>();
         rigi.isKinematic = true;
         return Status.Running;
-    }
-
-    protected override Status OnUpdate()
-    {
-        return Status.Success;
-    }
-
-    protected override void OnEnd()
-    {
     }
 }
 

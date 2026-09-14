@@ -11,22 +11,33 @@ public partial class TurnVisibleAction : Action
     [SerializeReference] public BlackboardVariable<GameObject> Self;
     private Material _selfMaterial;
 
+    /// <summary>
+    /// Macht alle Renderer des aktuellen Objekts und seiner Kindobjekte vollständig sichtbar.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Success"/>, wenn mindestens ein Renderer gefunden wurde;
+    /// andernfalls <see cref="Status.Failure"/>.
+    /// </returns>
     protected override Status OnStart()
     {
-        _selfMaterial = Self.Value.GetComponent<Material>();
-        Color color = _selfMaterial.color;
-        color.a = 100;
-        _selfMaterial.color = color;
+        Renderer[] renderers = Self.Value.GetComponentsInChildren<Renderer>();
+
+        if (renderers.Length == 0)
+        {
+            return Status.Failure;
+        }
+
+        foreach (var renderer in renderers)
+        {
+            foreach (var material in renderer.materials)
+            {
+                Color materialColor = material.color;
+                materialColor.a = 1f;
+                material.color = materialColor;
+            }
+        }
         return Status.Running;
     }
 
-    protected override Status OnUpdate()
-    {
-        return Status.Success;
-    }
-
-    protected override void OnEnd()
-    {
-    }
 }
 

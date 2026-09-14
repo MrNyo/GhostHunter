@@ -23,12 +23,12 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.003
-    second: {fileID: 1137511093685017222, guid: 7c109a2c0888f2946ab500821fac2a4e, type: 3}
+    second: {fileID: -6478536213147159724, guid: 148cd3c4b91703a4fb697c4a7b131de8, type: 3}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.005
-    second: {fileID: 1137511093685017222, guid: 7c109a2c0888f2946ab500821fac2a4e, type: 3}
+    second: {fileID: -6478536213147159724, guid: 148cd3c4b91703a4fb697c4a7b131de8, type: 3}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -48,12 +48,12 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.010
-    second: {fileID: 1137511093685017222, guid: 7c109a2c0888f2946ab500821fac2a4e, type: 3}
+    second: {fileID: -6478536213147159724, guid: 148cd3c4b91703a4fb697c4a7b131de8, type: 3}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.011
-    second: {fileID: 1137511093685017222, guid: 7c109a2c0888f2946ab500821fac2a4e, type: 3}
+    second: {fileID: -6478536213147159724, guid: 148cd3c4b91703a4fb697c4a7b131de8, type: 3}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -93,7 +93,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: dor
-    second: {fileID: 1137511093685017222, guid: 7c109a2c0888f2946ab500821fac2a4e, type: 3}
+    second: {fileID: -6478536213147159724, guid: 148cd3c4b91703a4fb697c4a7b131de8, type: 3}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule

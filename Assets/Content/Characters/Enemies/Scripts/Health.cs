@@ -11,7 +11,7 @@ public class Health : MonoBehaviour
     public float HealthNormalized => CurrentHealth / maxHealth;
     public bool IsDead { get; private set; }
 
-    public event Action<float, float> OnHealthChanged; // current, max
+    public event Action<float, float> OnHealthChanged; 
     public event Action OnHalfHealthReached;
     public event Action OnDeath;
 
@@ -22,6 +22,11 @@ public class Health : MonoBehaviour
         CurrentHealth = maxHealth;
     }
 
+    /// <summary>
+    /// Verringert die aktuelle Lebensenergie um den angegebenen Schadenswert.
+    /// Löst bei Bedarf Events für Gesundheitsänderung, Schwellenwert und Tod aus.
+    /// </summary>
+    /// <param name="amount">Die abzuziehende Schadensmenge. Muss größer als null sein.</param>
     public void TakeDamage(float amount)
     {
         if (IsDead || amount <= 0f) return;
@@ -40,17 +45,6 @@ public class Health : MonoBehaviour
             IsDead = true;
             OnDeath?.Invoke();
         }
-    }
-
-    public void Heal(float amount)
-    {
-        if (IsDead) return;
-
-        CurrentHealth = Mathf.Min(maxHealth, CurrentHealth + amount);
-        if (HealthNormalized > halfHealthThreshold)
-            _halfHealthTriggered = false;
-
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
     }
 }
 

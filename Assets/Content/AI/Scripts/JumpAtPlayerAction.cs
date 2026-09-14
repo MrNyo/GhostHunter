@@ -11,6 +11,14 @@ public partial class JumpAtPlayerAction : Action
     [SerializeReference] public BlackboardVariable<GameObject> Self;
     [SerializeReference] public BlackboardVariable<GameObject> Player;
 
+    /// <summary>
+    /// Aktiviert die physikbasierte Bewegung des aktuellen Objekts und wendet einen Impuls
+    /// in Richtung weg vom Spieler an.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Success"/>, wenn der Impuls erfolgreich auf das Objekt angewendet wurde;
+    /// andernfalls <see cref="Status.Failure"/>.
+    /// </returns>
     protected override Status OnStart()
     {
         Vector3 playerDirection = Self.Value.transform.position - Player.Value.transform.position;
@@ -20,13 +28,5 @@ public partial class JumpAtPlayerAction : Action
         return Status.Running;
     }
 
-    protected override Status OnUpdate()
-    {
-        return Status.Success;
-    }
-
-    protected override void OnEnd()
-    {
-    }
 }
 

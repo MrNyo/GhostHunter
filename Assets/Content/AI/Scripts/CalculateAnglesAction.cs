@@ -12,6 +12,14 @@ public partial class CalculateAnglesAction : Action
     [SerializeReference] public BlackboardVariable<GameObject> Object1;
     [SerializeReference] public BlackboardVariable<GameObject> Object2;
 
+    /// <summary>
+    /// Berechnet den Winkel zwischen der Vorwärtsrichtung des ersten Objekts und der Richtung
+    /// vom ersten zum zweiten Objekt. Der berechnete Winkel wird in <see cref="Angle"/> gespeichert.
+    /// </summary>
+    /// <returns>
+    /// <see cref="Status.Success"/>, wenn der Winkel erfolgreich berechnet wurde;
+    /// andernfalls <see cref="Status.Failure"/>.
+    /// </returns>
     protected override Status OnStart()
     {
         Vector3 watchedPerson = (Object2.Value.transform.position - Object1.Value.transform.position);
@@ -19,13 +27,5 @@ public partial class CalculateAnglesAction : Action
         return Status.Success;
     }
 
-    protected override Status OnUpdate()
-    {
-        return Status.Success;
-    }
-
-    protected override void OnEnd()
-    {
-    }
 }
 

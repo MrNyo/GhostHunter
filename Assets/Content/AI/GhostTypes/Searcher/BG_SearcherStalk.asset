@@ -207,7 +207,7 @@ MonoBehaviour:
         - rid: 2229909860498276505
         m_RegisteredObservers: []
         m_Conditions:
-        - rid: 2229909860498276506
+        - rid: -2
         m_RequiresAllConditions: 0
         True:
           rid: 2229909860498276504
@@ -278,15 +278,6 @@ MonoBehaviour:
         - rid: 2229909860498276517
         - rid: 2229909860498276518
         m_RegisteredObservers: []
-    - rid: 2229909860498276506
-      type: {class: SeesPlayerCondition, ns: , asm: Assembly-CSharp}
-      data:
-        Graph:
-          rid: 7084406437606064676
-        Self:
-          rid: 2229909860498276494
-        Player:
-          rid: 2229909860498276495
     - rid: 2229909860498276507
       type: {class: 'GameObjectToComponentBlackboardVariable`1[[UnityEngine.Transform, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -579,7 +570,7 @@ MonoBehaviour:
   - rid: 7084406451750830099
   - rid: 2229909857745764686
   - rid: 2229909857745764728
-  m_VersionTimestamp: 639219825808272036
+  m_VersionTimestamp: 639249729896213590
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: -3603644484946619217}
   m_RuntimeGraph: {fileID: -4337453078971239350}

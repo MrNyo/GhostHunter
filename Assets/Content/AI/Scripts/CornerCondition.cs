@@ -9,6 +9,15 @@ public partial class CornerCondition : Condition
     [SerializeReference] public BlackboardVariable<GameObject> Player;
     [SerializeReference] public BlackboardVariable<GameObject> Self;
 
+    /// <summary>
+    /// Prüft, ob sich der Spieler hinter dem aktuellen Objekt befindet.
+    /// Der Spieler gilt als hinter dem Objekt, wenn der Winkel zwischen dessen Vorwärtsrichtung
+    /// und der Richtung zum Spieler größer als der konfigurierte Grenzwert ist.
+    /// </summary>
+    /// <returns>
+    /// <c>true</c>, wenn sich der Spieler im hinteren Bereich des Objekts befindet;
+    /// andernfalls <c>false</c>.
+    /// </returns>
     public override bool IsTrue()
     {
         Vector3 playerDirection = Player.Value.transform.position;
@@ -23,11 +32,4 @@ public partial class CornerCondition : Condition
         return false;
     }
 
-    public override void OnStart()
-    {
-    }
-
-    public override void OnEnd()
-    {
-    }
 }

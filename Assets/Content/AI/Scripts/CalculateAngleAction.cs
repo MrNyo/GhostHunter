@@ -15,24 +15,10 @@ public partial class CalculateAngleAction : Action
 
     protected override Status OnStart()
     {
-        // Vector3 lookingPersonDirection = Player.Value.transform.forward;
          Vector3 watchedPerson = (Player.Value.transform.position - Self.Value.transform.position);
-        // float skalar = Vector3.Dot(lookingPersonDirection, watchedPerson);
-        // float angle = skalar / (watchedPerson.magnitude * lookingPersonDirection.magnitude);
-        // angle = Mathf.Acos(angle) * Mathf.Rad2Deg;
-        // Float.Value = angle;
         Float.Value = Vector3.Angle(watchedPerson, Self.Value.transform.forward);
         return Status.Success;
-        //return Status.Running;
     }
 
-    protected override Status OnUpdate()
-    {
-        return Status.Success;
-    }
-
-    protected override void OnEnd()
-    {
-    }
 }
 
