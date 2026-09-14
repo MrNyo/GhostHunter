@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Content/Menu/Menu.uss?fileID=7433441132597879392&amp;guid=5b0c3774253feb947aaf12f1541434bd&amp;type=3#Menu"/>
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.77);">
+        <ui:Label text="Rebind Keys" style="font-size: 30px; color: rgb(255, 255, 255); position: absolute; top: 143px; left: 744px;"/>
+        <ui:Label text="Interact" name="RebindLabel" style="position: absolute; top: 304px; left: 737px; color: rgb(255, 255, 255); font-size: 25px;"/>
+        <ui:Button text="Change" name="RebindButton" style="position: absolute; top: 301px; left: 916px; font-size: 25px;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,21 @@
+{
+	"highscores":
+		[
+			{
+				"name": "John",
+				"highscore": "15"
+			},
+			{
+				"name": "Peter",
+				"highscore": "14"
+			},
+			{
+				"name": "Frynn",
+				"highscore": "13"
+			},
+			{
+				"name": "Dan",
+				"highscore": "12"
+			}
+		]
+}
